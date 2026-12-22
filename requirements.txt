@@ -1,7 +1,4 @@
-pandas
-numpy
-mysql-connector-python
-plotly
-seaborn
-matplotlib
 streamlit
+pandas
+plotly
+streamlit-option-menu
