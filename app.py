@@ -85,6 +85,26 @@ if page == "Home":
     st.info("Explore property listings, prices, room types, hosts, reviews and geographical trends.")
     st.write("Add your Power BI dashboard screenshot or published report link here.")
 
+    st.divider()
+
+st.subheader("Let's Connect")
+st.write("Thank you for exploring my Airbnb Data Analysis project. Feel free to connect with me on LinkedIn.")
+
+st.link_button(
+    "Connect on LinkedIn",
+    "https://www.linkedin.com/in/george-infant-7b7766214"
+)
+
+st.caption("Airbnb Data Analysis | Python | Pandas | Plotly | Streamlit")
+st.divider()
+
+st.subheader("Let's Connect")
+st.write("Thank you for exploring my Airbnb Data Analysis project. Feel free to connect with me on LinkedIn.")
+
+st.link_button(
+    "Connect on LinkedIn",
+    "https://www.linkedin.com/in/george-infant-7b7766214"
+)
 
 # VIEW DETAILS PAGE
 elif page == "View Details":
